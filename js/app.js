@@ -1,6 +1,6 @@
 
-const cards = document.querySelectorAll('.card');
-const form = document.querySelector(".form-container");
+const cards = document.querySelectorAll('.card-JS');
+const form = document.querySelector(".form-container-JS");
 const hamburguer = document.querySelector(".hamburguer");
 const nav = document.querySelector(".nav");
 
@@ -11,7 +11,8 @@ hamburguer.addEventListener("click", () => {
         nav.classList.add("display");
     }
 });
-form.addEventListener("submit", () => {
+
+form.addEventListener("submit", event => {
     event.preventDefault();
 });
 
