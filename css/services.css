@@ -658,6 +658,11 @@ p {
         gap: 100px;
     }
 } 
+@media(min-width: 1024px) {
+    .s4-info {
+        flex-direction: row;
+    }
+}
 @media(min-width: 768px) and (max-width: 1200px) {
     .service01-content {
         width: 80%;
