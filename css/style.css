@@ -496,6 +496,7 @@ p, span {
     margin-bottom: -20px;
 }
 
+
 @media (max-width: 1000px) {
     .nav {
         z-index: -100;
@@ -511,6 +512,7 @@ p, span {
     }
     .nav-link {
         width: 100%;
+        height: 9vh;
     }
     .display {
         transform: translateY(0) translateX(-50%);
@@ -528,18 +530,23 @@ p, span {
     }
     .hamburguer {
         display: block;
-        width: 50px;
-        height: 50px;
+        width: 60px;
+        height: 60px;
         position: fixed;
         top: 0;
         left: 0;
         background-image: url('../imgs/ham.svg');
         background-position: center;
-        background-size: cover;
+        background-size: 45px;
+        background-repeat: no-repeat;
         z-index: 100;
         margin: 20px;
         transition: 0.1s ease-out;
         cursor: pointer;
+        border: 1px solid var(--Graphite);
+        border-radius: 10px;
+        padding: 20px;
+        backdrop-filter: blur(10px);
     }
     .hamburguer:active {
         background-color: var(--Bg);
@@ -576,16 +583,35 @@ p, span {
     .footer {
         grid-template-columns: none;
         grid-template-rows: repeat(4, max-content);
+        padding: 0;
     }
     .footer div {
         align-items: center;
     }
     .footer-block {
-        padding: 20px;
+        padding: 0px;
+        align-items: center;
+    }
+    .footer-socials {
+        width: 100%;
+    }
+    .footer-info {
+        gap: 20px;
+        padding: 10px;
+        grid-template-columns: repeat(1, 1fr);
+        text-align: center;
+    }
+    .footer-info div {
+        justify-self: center;
+    }
+    .footer-p {
+        padding: 0;
+        font-size: 16px;
     }
     .footer-copyright {
         grid-column: auto;
         margin: 30px auto;
+        padding: 0;
     }
     .main-bg {
         filter: blur(0);

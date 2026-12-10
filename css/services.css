@@ -28,8 +28,11 @@ p {
     font-size: 18px;
     line-height: 1.2;
 }
+.sevice01 {
+    width: 100%;
+}
 .service01-container {
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   max-height: 900px;
   position: relative;
@@ -64,7 +67,7 @@ p {
     z-index: 0;
 }
 .service01-cards {
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     max-height: 1080px;
     background-image: linear-gradient(-65deg, var(--Bg), var(--Black));
@@ -161,7 +164,7 @@ p {
     box-shadow: 0px 10px 50px -20px var(--Blue);
 }
 .service02 {
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     max-height: 800px;
 }
@@ -223,7 +226,7 @@ p {
     transition: all 0.1s ease-in;
 }
 .service03 {
-    width: 100vw;
+    width: 100%;
     height: 100vh;
     max-height: 1080px;
     background-color: var(--Footer);
@@ -344,4 +347,353 @@ p {
     background-position: center;
     background-size: cover;
     background-image: url('../imgs/RCV-03.jpg');
+}
+.service04 {
+    position: relative;
+    width: 100%;
+    height: 110vh;  
+    background-image:linear-gradient(45deg, var(--Footer), var(--Black));
+    z-index: 0;
+}
+.service04-bg {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../imgs/components-bg.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.1;
+    z-index: -1;
+}
+.service04-title {
+    margin: 20px 0 10px;
+    font-size: 25px;
+    color: var(--Coral);
+}
+.service04-container {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service04-grid {
+    margin: 50px;
+    width: 90%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 30px;
+}
+.service04-grid-element {
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 10px 50px -30px var(--Coral-bg);
+    transition: all 0.2s ease-in-out;
+    border: 1px solid var(--Coral);
+    border-radius: 10px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.s4-g1 {
+    grid-column: 1/2;
+    grid-row: 1/3;
+}
+.s4-g2 {
+    grid-column: 2/4;
+    grid-row: 1/2;
+}
+.s4-g3 {
+    grid-column: 2/4;
+    grid-row: 2/3;
+}
+.s4-g4 {
+    grid-column: 4/5;
+    grid-row: 1/2;
+}
+.s4-g5 {
+    grid-column: 4/5;
+    grid-row: 2/3;
+}
+.s4-g6 {
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+.s4-g7 {
+    grid-column: 3/5;
+    grid-row: 3/4;
+}
+.s4-card-img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    filter: brightness(0.2);
+    border-radius: 10px;
+    transition: all 0.2s ease-in;
+}
+.s4-g2-img {
+    background-image: url('../imgs/GPU.jpg');
+}
+.s4-g1-img {
+    background-image: url('../imgs/CPU.jpg');
+    background-position: center;
+    background-size: contain;
+}
+.s4-g3-img {
+    background-image: url('../imgs/Storage.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.s4-g4-img {
+    background-image: url('../imgs/MB.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.s4-g5-img {
+    background-image: url('../imgs/Case.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.s4-g6-img {
+    background-image: url('../imgs/PSU.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.s4-g7-img {
+    background-image: url('../imgs/Peripherals.jpg');
+    background-position: center;
+    background-size: cover;
+}
+.s4-card-title {
+    color: var(--Coral);
+    text-shadow: 1px 2px 2px var(--Black);
+}
+.service04-grid-element p {
+    color: var(--White);
+    text-shadow: 2px 1px 2px var(--Black);
+}
+.service04-grid-element:hover {
+    transform: translateY(-2px) scale(1.05) ;
+    border-width: 2px;
+    box-shadow: 0 10px 65px -30px var(--Coral);
+    border-color: var(--Coral-bg);
+}
+.service04-grid-element:hover > .s4-card-img {
+    filter: brightness(0.5);
+}
+.s4-extrainfo {
+    width: 100vw;
+    height: 300px;
+    background-color: var(--Footer);
+}
+.s4-info-svg {
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.s4-svg01 {
+    background-image: url('../imgs/01-consultation.svg');
+}
+.s4-svg02 {
+    background-image: url('../imgs/02-personalized-solution.svg');
+}
+.s4-svg03 {
+    background-image: url('../imgs/03-execution.svg');
+}
+.s4-svg04 {
+    background-image: url('../imgs/04-quality-assurance.svg');
+}
+.s4-info {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    padding: 20px;
+}
+.s4-info-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+@media(min-width: 0px) and (max-width: 1440px) {
+    p {
+        font-size: 16px;
+    }
+    .service01-content {
+        width: 100%;
+    }
+    .service01-cards {
+        flex-direction: column;
+        min-height: fit-content;
+    }
+    .service01-card-container {
+        height: fit-content;
+    }
+    .service01-card {
+        min-height: fit-content;
+        position:static;
+        height: 500px;
+        filter: none;
+    }
+    .card-1{
+    box-shadow: 0px 10px 50px -20px var(--Coral);
+    }
+    .card-2 {
+    box-shadow: 0px 10px 50px -20px var(--Lemon);
+    }
+    .card-3 {
+    box-shadow: 0px 10px 50px -20px var(--Blue);
+    }
+    .service02 {
+        height: fit-content;
+        max-height: none;
+    }
+    .service02-container {
+        flex-direction: column;
+    }
+    .service02-main-content {
+        padding: 30px;
+        height: 500px;
+    }
+    .service02-title-container {
+        width: 100%;
+    }
+    .service02-aside {
+        width: 100%;
+        border-top: 2px solid;
+        border-image:linear-gradient(to left, transparent 20%, var(--White), transparent 80%) 1;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .service02-aside-element > h3 {
+    color: var(--Blue);
+    }
+    .service03 {
+        max-height: none;
+        height: fit-content;
+        position: static;
+        display: flex;
+    }
+    .service03-container {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin: 50px 0;
+    }
+    .service03-bg {
+        height: 400px;
+        width: 90%;
+        text-align: center;
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: none;
+        border-radius: 0px;
+    }
+    .service03-img {
+        border-radius: 0px;
+    }
+    .service03-content {
+        position: static;
+    }
+    .content-01, .content-02, .content-03 {
+        width: 90%;
+        height: 500px;
+        flex-direction: column-reverse;
+    }
+    .content-02 {
+        flex-direction: column-reverse;
+    }
+    .content-02 p, .content-03 p {
+        display: block;
+        height: 100%;
+        text-align: center;
+        display: flex;
+        align-items: center;
+    }
+    .content-03 {
+        flex-direction: column;
+    }
+    .service03-content03-img {
+        height: 100%;
+    }
+    .service04 {
+        height: fit-content;
+    }
+    .service04-grid {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(7, 1fr);
+    }
+    .s4-g1, .s4-g2, .s4-g3, .s4-g4, .s4-g5, .s4-g6, .s4-g7 {
+        grid-column: 1;
+        grid-row: auto;
+        height: 400px;
+    }
+    .s4-extrainfo {
+        height: fit-content;
+        padding: 50px 0;
+    }
+    .s4-info {
+        flex-direction: column;
+        gap: 100px;
+    }
+} 
+@media(min-width: 768px) and (max-width: 1200px) {
+    .service01-content {
+        width: 80%;
+    }
+    .service01-card {
+        height: 400px;
+        width: 60%;
+    }
+    .service03-content {
+        width: 70%;
+        height: 400px;
+    }
+    .service04-grid {
+        width: 70%;
+    }
+}
+
+@media(min-width: 1201px) and (max-width: 1440px) {
+    .service01-card {
+        width: 40%;
+        height: 400px;
+    }
+    .service03-content {
+        width: 50%;
+        height: 400px;
+    }
+    .service04-grid {
+        width: 50%;
+    }
+}
+@media(min-width: 1441px) and (max-width: 1800px) {
+    .service01-cards {
+        width: 100%;
+        height: 1000px;
+    }
+    .service03 {
+        height: 900px;
+    }
 }
